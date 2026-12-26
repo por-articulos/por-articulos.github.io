@@ -7,7 +7,7 @@ LEYES = {
     "menu": "Estatuto", "corto": "Estatuto de Autonomía para Andalucía", "nombre": "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía"},
   "laula": {"id": "BOE-A-2010-11491", "ruta": "es-an/af/BOE-A-2010-11491.md", "slug": "ley-5-2010-autonomia-local-andalucia",
     "menu": "Ley 5/2010", "corto": "Ley 5/2010 (LAULA)", "nombre": "Ley 5/2010, de 11 de junio, de autonomía local de Andalucía"},
-  "junta": {"id": "BOE-A-2007-19819", "ruta": "es-an/3a/BOE-A-2007-19819.md", "slug": "ley-9-2007-administracion-junta-andalucia",
+  "junta": {"id": "BOE-A-2007-19819", "ruta": "es-an/3a/BOE-A-2007-19819.md", "slug": "ley-9-2007-administracion-junta-andalucia", "anclas": {118: "a1-2"},
     "menu": "Ley 9/2007", "corto": "Ley 9/2007 (LAJA)", "nombre": "Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía"},
 }
 def limpia(t):
