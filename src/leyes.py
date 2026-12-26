@@ -4,11 +4,11 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 LEYES = {
   "estatuto": {"id": "BOE-A-2007-5825", "ruta": "es/fd/BOE-A-2007-5825.md", "slug": "estatuto-autonomia-andalucia",
-    "corto": "Estatuto de Autonomía para Andalucía", "nombre": "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía"},
+    "menu": "Estatuto", "corto": "Estatuto de Autonomía para Andalucía", "nombre": "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía"},
   "laula": {"id": "BOE-A-2010-11491", "ruta": "es-an/af/BOE-A-2010-11491.md", "slug": "ley-5-2010-autonomia-local-andalucia",
-    "corto": "Ley 5/2010 (LAULA)", "nombre": "Ley 5/2010, de 11 de junio, de autonomía local de Andalucía"},
+    "menu": "Ley 5/2010", "corto": "Ley 5/2010 (LAULA)", "nombre": "Ley 5/2010, de 11 de junio, de autonomía local de Andalucía"},
   "junta": {"id": "BOE-A-2007-19819", "ruta": "es-an/3a/BOE-A-2007-19819.md", "slug": "ley-9-2007-administracion-junta-andalucia",
-    "corto": "Ley 9/2007 (LAJA)", "nombre": "Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía"},
+    "menu": "Ley 9/2007", "corto": "Ley 9/2007 (LAJA)", "nombre": "Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía"},
 }
 def limpia(t):
     t = re.sub(r'(?m)^>.*$', '', t)                 # notas de redacción del BOE
