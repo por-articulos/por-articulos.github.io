@@ -12,7 +12,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,
 .cab .ancho{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:.6rem}
 .cab a{text-decoration:none;color:inherit}.logo{font:700 1.3rem/1 Literata,serif}.logo mark{background:var(--noche);color:var(--marca);padding:.08em .25em .12em}
 .cab nav{display:flex;gap:1.3rem;font-size:.95rem;font-weight:500;white-space:nowrap}.cab nav a{padding:.5rem 0;border-bottom:3px solid transparent}.cab nav a:hover,.cab nav [aria-current]{border-color:var(--noche)}
-.banda{padding:1.2rem 0 2.6rem}.banda a{color:inherit}.banda .entra{color:inherit}.banda.previa{padding-bottom:6.5rem}
+.banda{padding:1.2rem 0 2.6rem;margin-top:-1px}.banda a{color:inherit}.banda .entra{color:inherit}.banda.previa{padding-bottom:6.5rem}
 main{padding-bottom:4rem}
 h1,h2,h3{font-family:Literata,serif;line-height:1.15;text-wrap:balance;margin:0}h1{font-size:clamp(2.05rem,1.2rem + 3.4vw,3.5rem);font-weight:700;letter-spacing:-.015em}h2{font-size:1.65rem;margin:3.2rem 0 1rem}h3{font-size:1.1rem}
 p{max-width:65ch;margin:.7rem 0}.entra{font-size:1.15rem;line-height:1.5;color:var(--gris)}
