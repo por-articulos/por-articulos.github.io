@@ -13,7 +13,7 @@ function filtro(){var s=document.getElementById("parte"),v=s?s.value:"";if(v==="
 function empezar(){var n=document.getElementById("num"),r=document.getElementById("resta"),b=filtro();
  resta=r?parseFloat(r.value):0;lista=mezcla(b).slice(0,n?parseInt(n.value,10):(D.n||10));pos=0;res=[];
  if(!lista.length){caja.replaceChildren(el("p",null,"No tienes preguntas falladas guardadas en este navegador. Elige otra parte de la ley."));return}
- medir("test-empezado");pinta()}
+ pinta()}
 function marcaTexto(nodo,texto,cita){var a=texto.toLowerCase().indexOf(cita.toLowerCase());if(a<0){nodo.textContent=texto;return}
  nodo.append(texto.slice(0,a));var m=el("mark",null,texto.slice(a,a+cita.length));nodo.append(m,texto.slice(a+cita.length));return m}
 function pinta(){var q=lista[pos];caja.replaceChildren();
@@ -22,7 +22,7 @@ function pinta(){var q=lista[pos];caja.replaceChildren();
  q.o.forEach(function(t,i){var b=el("button","op");b.type="button";b.append(el("b",null,L[i]),el("span",null,t));b.onclick=function(){responde(i)};bs.push(b);caja.append(b)});
  var ac=el("div","acciones"),bl=el("button","boton sec","Dejar en blanco");bl.type="button";bl.onclick=function(){responde(-1)};ac.append(bl);caja.append(ac);
  if(pos)e.focus();
- function responde(i){res.push(i<0?0:i===q.ok?1:-1);var f=leer();if(i===q.ok)delete f[q.id];else f[q.id]=1;guardar(f);
+ function responde(i){if(!res.length)medir("test-empezado");res.push(i<0?0:i===q.ok?1:-1);var f=leer();if(i===q.ok)delete f[q.id];else f[q.id]=1;guardar(f);
   bs.forEach(function(b,k){b.disabled=true;if(k===q.ok)b.classList.add("si");else if(k===i)b.classList.add("no")});ac.remove();
   var s=el("p","sentencia "+(i===q.ok?"si":"no"),i===q.ok?"Correcta.":(i<0?"En blanco. ":"Incorrecta. ")+"La respuesta es la "+L[q.ok]+".");s.setAttribute("role","status");caja.append(s);
   var a=D.leyes[q.ley].arts[q.art],d=el("div","articulo");d.append(el("h3",null,"Artículo "+q.art+(a.r?". "+a.r:"")));var t=el("div","txt");t.tabIndex=0;t.setAttribute("aria-label","Texto del artículo "+q.art);var mk=marcaTexto(t,a.t,q.cita);d.append(t);
