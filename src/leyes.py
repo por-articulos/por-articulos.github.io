@@ -7,6 +7,8 @@ LEYES = {
     "corto": "Estatuto de Autonomía para Andalucía", "nombre": "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía"},
   "laula": {"id": "BOE-A-2010-11491", "ruta": "es-an/af/BOE-A-2010-11491.md", "slug": "ley-5-2010-autonomia-local-andalucia",
     "corto": "Ley 5/2010 (LAULA)", "nombre": "Ley 5/2010, de 11 de junio, de autonomía local de Andalucía"},
+  "junta": {"id": "BOE-A-2007-19819", "ruta": "es-an/3a/BOE-A-2007-19819.md", "slug": "ley-9-2007-administracion-junta-andalucia",
+    "corto": "Ley 9/2007 (LAJA)", "nombre": "Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía"},
 }
 def limpia(t):
     t = re.sub(r'(?m)^>.*$', '', t)                 # notas de redacción del BOE
@@ -39,6 +41,7 @@ def preguntas(clave):
         a = arts.get(int(n))
         if not a: fallos.append(f'{clave}:{i} no existe el artículo {n}'); continue
         if norm(cita).lower() not in norm(a['texto']).lower(): fallos.append(f'{clave}:{i} art. {ref}: la cita ya no está en la ley -> {cita}')
+        elif not any(norm(cita).lower() in norm(x).lower() for x in a['texto'].split('\n')): fallos.append(f'{clave}:{i} art. {ref}: la cita ocupa varias líneas y no se subrayaría')
         elif ap:
             ini = re.search(rf'(?m)^{ap}\.\s', a['texto']); fin = re.search(rf'(?m)^{int(ap)+1}\.\s', a['texto'])
             if ini:
