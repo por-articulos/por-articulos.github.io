@@ -29,7 +29,7 @@ jobs:
       - id: paginas
         uses: actions/configure-pages@v5
       - name: Construir la web
-        run: BASE_URL="${{ steps.paginas.outputs.base_url }}" GOATCOUNTER="${{ vars.GOATCOUNTER }}" python src/construir.py && ./src/pdf.sh
+        run: BASE_URL="${{ steps.paginas.outputs.base_url }}" GOATCOUNTER="${{ vars.GOATCOUNTER || 'porarticulos' }}" python src/construir.py && ./src/pdf.sh
       - uses: actions/upload-pages-artifact@v3
         with: {path: publico}
       - id: pub
