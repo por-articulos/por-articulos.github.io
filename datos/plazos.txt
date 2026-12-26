@@ -1,0 +1,25 @@
+# articulo | asunto | dato | cita
+93.1 | Ley de transferencia y delegación de competencias en los Ayuntamientos | Mayoría absoluta | Por ley, aprobada por mayoría absoluta
+102.2 | Aprobar o reformar el Reglamento del Parlamento | Mayoría absoluta | el voto de la mayoría absoluta de los Diputados
+103.3 | Pedir una sesión extraordinaria del Parlamento | Una cuarta parte de los Diputados | de una cuarta parte de los Diputados
+103.3 | Duración mínima total de los dos períodos ordinarios | 8 meses al año | durarán un total de ocho meses como mínimo
+104.3 | Celebrar elecciones tras expirar el mandato | Entre 30 y 60 días | entre los treinta y sesenta días posteriores a la expiración del mandato
+104.3 | Convocar la sesión constitutiva tras las elecciones | 25 días | dentro de los veinticinco días siguientes
+105.1 | Aprobar la ley electoral | Mayoría absoluta | que requerirá mayoría absoluta para su aprobación
+110.2 | Convalidar un decreto-ley | 30 días desde su promulgación | en el plazo improrrogable de treinta días
+116 | Publicar las leyes en el BOJA | 15 días desde su aprobación | en el plazo de quince días desde su aprobación
+118.3 | Investidura, primera votación | Mayoría absoluta | en primera votación, obtener mayoría absoluta
+118.3 | Investidura, segunda votación | 48 horas después y mayoría simple | si obtuviera mayoría simple en la segunda o sucesivas votaciones
+118.3 | Disolución automática si no hay Presidente | 2 meses desde la primera votación | transcurrido el plazo de dos meses a partir de la primera votación
+125.1 | Otorgar la confianza en una cuestión de confianza | Mayoría simple | la mayoría simple de los Diputados
+125.2 | Convocar el pleno de elección si se pierde la confianza | 15 días como máximo | en el plazo máximo de quince días
+126.1 | Proponer una moción de censura | Una cuarta parte de los parlamentarios | por una cuarta parte de los parlamentarios
+126.1 | Votar una moción de censura | 5 días desde su presentación | hasta que transcurran cinco días desde su presentación
+126.1 | Aprobar una moción de censura | Mayoría absoluta | mediante la adopción por mayoría absoluta de la moción de censura
+127.3 | Volver a disolver el Parlamento | 1 año desde la disolución anterior | antes de que haya transcurrido un año desde la anterior
+248.1 | Proponer la reforma del Estatuto desde el Parlamento | Una tercera parte de sus miembros | a propuesta de una tercera parte de sus miembros
+248.1 | Aprobar la reforma del Estatuto en el Parlamento | Dos tercios | por mayoría de dos tercios
+248.2 | Volver a debatir una reforma rechazada | 1 año | hasta que haya transcurrido un año
+248.3 | Someter la reforma a referéndum | 6 meses como máximo | en el plazo máximo de seis meses
+249 | Respuesta de las Cortes en el procedimiento simplificado | 30 días | Si en el plazo de treinta días
+250 | Retirar la propuesta de reforma | Tres quintos | por mayoría de tres quintos

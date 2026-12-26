@@ -1,0 +1,39 @@
+name: Comprobar leyes y publicar
+on:
+  push: {branches: [main]}
+  schedule: [{cron: "23 4 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write, id-token: write, issues: write}
+concurrency: {group: publicar, cancel-in-progress: false}
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.pub.outputs.page_url }}"}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Bajar la última versión de las leyes
+        if: github.event_name != 'push'
+        run: python src/actualizar.py
+      - name: Comprobar cada respuesta contra la ley
+        run: python pruebas/comprobar.py
+      - name: Avisar si ha cambiado un artículo
+        if: github.event_name != 'push'
+        run: |
+          if [ -s cambios.md ]; then gh issue create --title "Ha cambiado una ley: revisar preguntas" --body-file cambios.md; fi
+          rm -f cambios.md
+          git config user.name "por-articulos"; git config user.email "actions@users.noreply.github.com"
+          git add leyes && (git diff --cached --quiet || (git commit -m "Actualiza el texto de las leyes" && git push))
+      - id: paginas
+        uses: actions/configure-pages@v5
+      - name: Construir la web
+        run: BASE_URL="${{ steps.paginas.outputs.base_url }}" GOATCOUNTER="${{ vars.GOATCOUNTER }}" python src/construir.py && ./src/pdf.sh
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: publico}
+      - id: pub
+        uses: actions/deploy-pages@v4
+      - name: Avisar si algo falla
+        if: failure()
+        run: gh issue create --title "La publicación ha fallado" --body "La web sigue con la versión anterior. Detalle en ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
